@@ -24,40 +24,4 @@ convergence.
 | Robust Scaling | (x − median) / IQR | varies | When data has outliers |
 | MaxAbs Scaling | x / max(\|x\|) | [−1, 1] | For sparse data |
 
-## Project Structure
-
-```
-.
-├── README.md           # This file
-├── data/               # Place your dataset here (e.g. data/dataset.csv)
-└── notebooks/ or src/  # Your analysis notebook or scripts
-```
-
-## Getting Started
-
-### Prerequisites
-
-```bash
-pip install pandas numpy scikit-learn matplotlib seaborn
-```
-
-### Usage
-
-1. Add your dataset to the `data/` folder.
-2. Open the notebook / run the script to apply the normalization techniques.
-3. Compare the results across techniques.
-
-## Tools & Libraries
-
-- **pandas** — data loading and manipulation
-- **numpy** — numerical operations
-- **scikit-learn** — `MinMaxScaler`, `StandardScaler`, `RobustScaler`, `MaxAbsScaler`
-- **matplotlib / seaborn** — visualizing distributions before and after scaling
-
-## Author
-
-JOliviaEva
-
-## License
-
 This project is for educational purposes (Machine Learning Lab 2).
